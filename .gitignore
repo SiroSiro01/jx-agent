@@ -1,0 +1,36 @@
+# Heavy game data & pack files
+*.pak
+Server/server1/pak/maps.pak.txt
+
+# Audio & compiled font assets
+*.mp3
+*.fnt
+
+# Binaries, libraries, drivers & archives
+*.exe
+*.dll
+*.so
+*.driver
+*.rar
+*.zip
+Client.dev/VietGuardJX
+Server/server1/jx_linux_y
+Server/gateway/goddess_y
+Server/gateway/bishop_y
+Server/gateway/backupdaemon
+Server/gateway/s3relay/s3relay_y
+
+# Third-party auto tools
+Client.dev/Auto/
+
+# Screenshots, runtime logs & local user data
+Client.dev/pic/
+Client.dev/UserData/
+Logs/
+**/Logs/
+**/relay_log/
+
+# Crash dumps & local notes
+*.dmp
+gamecrash_*.log
+thong-tin.txt
